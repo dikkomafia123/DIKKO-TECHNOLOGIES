@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | DIKKO Technologies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-icon">D</span><span>DIKKO <span class="brand-tech">TECHNOLOGIES</span></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="index.html">Home</a><a href="about.html">About Us</a><a class="active" href="contact.html">Contact</a>
+        <a class="button nav-button" href="#contact-form">Let’s talk ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero wrap reveal">
+      <span class="eyebrow">Let’s talk</span>
+      <h1>Tell us about your <span class="yellow-text">big idea.</span></h1>
+      <p>Have a question or a website project in mind? Fill out the form and your email app will prepare a message for you.</p>
+      <div class="breadcrumbs"><a href="index.html">Home</a><span>/</span><span>Contact</span></div>
+    </section>
+
+    <section class="section wrap contact-layout" id="contact-form">
+      <div class="contact-info reveal">
+        <span class="eyebrow">Contact details</span>
+        <h2>We’d love to <span class="yellow-text">hear from you.</span></h2>
+        <p class="muted">Share a few details about your idea. We’ll be happy to start a conversation.</p>
+        <a class="contact-detail" href="mailto:abdullahidikko2009@gmail.com">
+          <span class="detail-icon">✉</span><span><small>Email us</small><b>abdullahidikko2009@gmail.com</b></span>
+        </a>
+        <div class="contact-detail"><span class="detail-icon">⌖</span><span><small>Where we work</small><b>Available for projects everywhere</b></span></div>
+      </div>
+
+      <form class="contact-form reveal" id="messageForm">
+        <div class="form-row">
+          <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Your name" required></div>
+          <div class="field"><label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+        </div>
+        <div class="field"><label for="subject">Project or subject</label><input id="subject" name="subject" placeholder="What would you like to discuss?" required></div>
+        <div class="field"><label for="message">Your message</label><textarea id="message" name="message" placeholder="Tell us a little about your idea…" required></textarea></div>
+        <button class="button" type="submit">Prepare email ↗</button>
+        <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="index.html"><span class="brand-icon">D</span><span>DIKKO <span class="brand-tech">TECHNOLOGIES</span></span></a>
+      <span>© <span data-year></span> DIKKO Technologies. Built with care.</span>
+      <div class="footer-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="contact.html">Contact</a></div>
+    </div>
+  </footer>
+</body>
+</html>
